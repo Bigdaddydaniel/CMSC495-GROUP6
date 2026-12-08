@@ -1,0 +1,16 @@
+INFO:     Started server process [7]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8716 (Press CTRL+C to quit)
+INFO:     127.0.0.1:53864 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "POST /chat HTTP/1.1" 200 OK
+GET /health 200 {'status': 'ok', 'release': 'alpha'}
+POST /chat 200 answered Account Support Policy
+POST /chat 200 escalated Human Support Policy
+PASS: isolated deployment accepted
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7]

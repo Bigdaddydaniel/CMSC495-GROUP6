@@ -1,0 +1,71 @@
+{
+  "tests_passed": 8,
+  "coverage": {
+    "app/__init__.py": {
+      "hit": 0,
+      "total": 0,
+      "missed": []
+    },
+    "app/ai.py": {
+      "hit": 28,
+      "total": 28,
+      "missed": []
+    },
+    "app/conversations.py": {
+      "hit": 10,
+      "total": 10,
+      "missed": []
+    },
+    "app/feedback.py": {
+      "hit": 5,
+      "total": 5,
+      "missed": []
+    },
+    "app/knowledge.py": {
+      "hit": 1,
+      "total": 1,
+      "missed": []
+    },
+    "app/main.py": {
+      "hit": 35,
+      "total": 35,
+      "missed": []
+    },
+    "app/models.py": {
+      "hit": 16,
+      "total": 16,
+      "missed": []
+    },
+    "app/tickets.py": {
+      "hit": 8,
+      "total": 8,
+      "missed": []
+    }
+  },
+  "benchmarks": [
+    {
+      "clients": 1,
+      "requests": 300,
+      "correct": 300,
+      "median_ms": 2.26,
+      "p95_ms": 3.92,
+      "requests_per_second": 417.5
+    },
+    {
+      "clients": 8,
+      "requests": 300,
+      "correct": 300,
+      "median_ms": 15.82,
+      "p95_ms": 26.59,
+      "requests_per_second": 439.0
+    }
+  ],
+  "versions": {
+    "fastapi": "0.141.1",
+    "starlette": "1.6.0",
+    "scikit-learn": "1.8.0",
+    "httpx": "0.28.1",
+    "uvicorn": "0.52.1"
+  },
+  "python": "3.12.16"
+}

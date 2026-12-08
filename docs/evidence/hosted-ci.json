@@ -1,0 +1,44 @@
+{
+  "source": "https://github.com/Bigdaddydaniel/CMSC495-GROUP6/actions/runs/44206706413/job/134474383689",
+  "workflow": "Group 6 Alpha CI",
+  "job": "test",
+  "run_id": 44206706413,
+  "head_sha": "d742d5af68d0d2d09eaf68b3dd156391573c70c0",
+  "conclusion": "success",
+  "started_at": "2026-11-18T00:18:16Z",
+  "completed_at": "2026-11-18T00:18:36Z",
+  "steps": [
+    {
+      "name": "Set up job",
+      "conclusion": "success"
+    },
+    {
+      "name": "Checkout repository",
+      "conclusion": "success"
+    },
+    {
+      "name": "Set up Python",
+      "conclusion": "success"
+    },
+    {
+      "name": "Install dependencies",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run automated tests",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Set up Python",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Checkout repository",
+      "conclusion": "success"
+    },
+    {
+      "name": "Complete job",
+      "conclusion": "success"
+    }
+  ]
+}
