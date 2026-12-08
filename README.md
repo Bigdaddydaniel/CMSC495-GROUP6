@@ -46,3 +46,7 @@ This prototype intentionally uses local/in-memory components so the team can pro
 - The earlier 10,000-concurrent-user architecture target has not been validated by this Alpha.
 
 These items are documented intentionally and should not be interpreted as production-ready features.
+
+## Unit 8 final portfolio
+
+This package extends the Group 6 Alpha at commit `d742d5a`. Start with the [reviewer and user guide](docs/PORTFOLIO.md) for installation, API examples, team contributions, verification results and release limits. Run the suite from the repository root with `python -m pytest -q`. The extended workflow additionally measures performance and starts a temporary loopback deployment, verifies it over HTTP, and retains the results. The archived GitHub run predates these additions.
